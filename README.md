@@ -21,3 +21,6 @@ Instagram: https://www.instagram.com/qgym.in/
 Facebook: https://www.facebook.com/qgym.in
 
 X: https://x.com/qgym_in
+
+
+YouTube: https://www.youtube.com/@qgym_in
